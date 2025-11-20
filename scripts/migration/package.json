@@ -1,0 +1,27 @@
+{
+  "name": "video-data-migration",
+  "version": "1.0.0",
+  "description": "Migration script for video lesson data to Firestore",
+  "main": "migrateVideoData.ts",
+  "scripts": {
+    "migrate": "ts-node migrateVideoData.ts",
+    "test": "echo \"No tests specified\" && exit 0"
+  },
+  "dependencies": {
+    "firebase-admin": "^12.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "ts-node": "^10.9.0",
+    "typescript": "^5.0.0"
+  },
+  "keywords": [
+    "firebase",
+    "firestore", 
+    "migration",
+    "education",
+    "videos"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}

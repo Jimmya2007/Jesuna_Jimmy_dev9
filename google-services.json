@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "583681446673",
+    "project_id": "nineandbacc-fd78c",
+    "storage_bucket": "nineandbacc-fd78c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:583681446673:android:db95dd20e736d8259172b0",
+        "android_client_info": {
+          "package_name": "com.jimjesus.nineandbacc"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "583681446673-i2flho186391umcr6bui5sja15s3anei.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC-PJDRE2KNwKqpezy7RSpuaoIWhSQqJN0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "583681446673-i2flho186391umcr6bui5sja15s3anei.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
